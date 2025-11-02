@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Vervecken</title>
+  <style>
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background-color: #dbecec; /* zachte lichtblauwe kleur */
+      color: #111;
+      margin: 80px;
+      line-height: 1.6;
+    }
+
+    header {
+      margin-bottom: 80px;
+    }
+
+    h1 {
+      font-size: 2.2em;
+      margin: 0;
+    }
+
+    h2 {
+      font-weight: normal;
+      font-size: 1.1em;
+      margin-top: 5px;
+      color: #333;
+    }
+
+    nav {
+      margin-top: 60px;
+    }
+
+    .nav-link {
+      display: block;
+      font-size: 1.5em;
+      color: #111;
+      text-decoration: none;
+      margin-bottom: 25px;
+      transition: color 0.3s;
+    }
+
+    .nav-link:hover {
+      color: #3a6b8a;
+    }
+
+    section {
+      display: none;
+    }
+
+    .active {
+      display: block;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 40px;
+      text-decoration: none;
+      color: #3a6b8a;
+      font-weight: bold;
+    }
+
+    .back-link:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Luna Vervecken</h1>
+    <h2>Evolutie: Lost in Tra(i)nslation</h2>
+  </header>
+
+  <!-- Startpagina -->
+  <section id="home" class="active">
+    <nav>
+      <a href="#" class="nav-link" onclick="showPage('week1')">WEEK 1</a>
+      <a href="#" class="nav-link" onclick="showPage('week2')">WEEK 2</a>
+      <a href="#" class="nav-link" onclick="showPage('week3')">WEEK 3</a>
+      <a href="#" class="nav-link" onclick="showPage('week4')">WEEK 4</a>
+      <a href="#" class="nav-link" onclick="showPage('week5')">WEEK 5</a>
+    </nav>
+  </section>
+
+  <!-- Week 1 -->
+  <section id="week1">
+    <h1>Week 1</h1>
+    <p>In de eerste week heb ik de opdracht grondig bestudeerd om goed te begrijpen wat er precies verwacht werd.</p>
+    <p>Daarna bezocht ik het station van Antwerpen om te observeren hoe zij hun informatieborden hebben ontworpen.</p>
+    <p>Omdat ik zelf niet vaak met de trein reis, was dit een interessant moment om echt aandacht te besteden aan de manier waarop reizigers informatie krijgen.</p>
+    <p>Ik vroeg ook aan verschillende doelgroepen waar zij het eerst naar kijken op een infobord. Op basis van die bevindingen maakte ik enkele potloodschetsen met de juiste verhoudingen, zodat ik kon experimenteren met de plaatsing van alle gevraagde informatie.</p>
+    <a href="#" class="back-link" onclick="showPage('home')">← Terug naar startpagina</a>
+  </section>
+
+  <!-- Week 2 -->
+  <section id="week2">
+    <h1>Week 2</h1>
+    <p>Tijdens de tweede week besprak ik het resultaat van mijn eerste schetsen met enkele medestudenten.</p>
+    <p>Aan de hand van hun feedback bracht ik verschillende aanpassingen aan in de volgorde en de indeling van de informatie.</p>
+    <p>Vervolgens werkte ik de tekeningen opnieuw uit, dit keer met stift om de details duidelijker te maken.</p>
+    <p>Ik begon ook met het invullen van voorbeelden van correcte informatie, zodat het geheel realistischer werd.</p>
+    <a href="#" class="back-link" onclick="showPage('home')">← Terug naar startpagina</a>
+  </section>
+
+  <!-- Week 3 -->
+  <section id="week3">
+    <h1>Week 3</h1>
+    <p>In week drie begon ik te experimenteren met het voor mij nog nieuwe programma <strong>Figma</strong>.</p>
+    <p>Ik leerde stap voor stap hoe het werkt en maakte mijn eerste digitale versies van de schetsen.</p>
+    <p>Het was even wennen aan de interface, maar al snel ontdekte ik hoe handig het programma is voor het ontwerpen van borden.</p>
+    <a href="#" class="back-link" onclick="showPage('home')">← Terug naar startpagina</a>
+  </section>
+
+  <!-- Week 4 -->
+  <section id="week4">
+    <h1>Week 4</h1>
+    <p>Tijdens de vierde week dacht ik bewust na over kleurgebruik en leesbaarheid.</p>
+    <p>Ik testte verschillende kleurcombinaties in Figma om te zien wat het beste werkte.</p>
+    <p>Daarnaast maakte ik nog enkele aanpassingen aan de lay-out.</p>
+    <p>Op het einde van de week ontwierp ik een duidelijke samenhang tussen alle borden, zodat ze één geheel vormden.</p>
+    <a href="#" class="back-link" onclick="showPage('home')">← Terug naar startpagina</a>
+  </section>
+
+  <!-- Week 5 -->
+  <section id="week5">
+    <h1>Week 5</h1>
+    <p>In de laatste week leerde ik hoe ik mijn ontwerpen vanuit Figma kon overzetten naar <strong>Visual Studio Code</strong>, met hulp van ChatGPT.</p>
+    <p>Ik begon te experimenteren met eenvoudige stukjes code, zoals het aanpassen van kleuren en het structureren van de pagina.</p>
+    <a href="#" class="back-link" onclick="showPage('home')">← Terug naar startpagina</a>
+  </section>
+
+  <script>
+    function showPage(pageId) {
+      document.querySelectorAll('section').forEach(section => {
+        section.classList.remove('active');
+      });
+      document.getElementById(pageId).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+  </script>
+
+</body>
+</html>
